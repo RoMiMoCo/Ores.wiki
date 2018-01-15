@@ -11,6 +11,6 @@ In addition to the values that can be defined for metal ores, gem ores can also 
 Variant gem ores are affected by fortune differently.
 * poor - Not affected by fortune, drops 0-1
 * low - Not affected by fortune, drops 0-2
-* moderate - affected by fortune, drops 0-2
-* high - affected by fortune, drops 0-3
-* rich - affected by fortune, drops 0-4
+* moderate - affected by fortune, drops 0-2 (before fortune bonus) 
+* high - affected by fortune, drops 0-3 (before fortune bonus)
+* rich - affected by fortune, drops 0-4 (before fortune bonus)
