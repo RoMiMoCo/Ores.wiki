@@ -16,7 +16,7 @@ The following values can be defined for metal ores:
 * Generation - A JSON object defining how this ore should spawn (currently overworld only)
   * MinY - the minimum Y level for the ore.
   * MaxY - the maximum Y level for the ore.
-  * SpawnChance - How many times per chunk the ore will be attempt to spawn.
+  * SpawnChance - How many times per chunk the ore will attempt to spawn.
   * VeinSize - How many blocks will be spawned in a single vein.
   * Rarities - A JSON Object containing a key-value pair for one, many, or all variants.
     * Key: "Poor", "Low", "Moderate","High","Rich"
