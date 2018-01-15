@@ -5,4 +5,4 @@ Romimoco-Ores is a mini mod created to facilitate adding custom ores to Minecraf
 Two main types of ores can be defined, 
 ## [Metal Ores](https://github.com/RoMiMoCo/Ores/wiki/Metal-Ores)
 and
-## Gem Ores
+## [Gem Ores](https://github.com/RoMiMoCo/Ores/wiki/Gem-Ores)
