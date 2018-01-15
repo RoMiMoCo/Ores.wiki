@@ -5,7 +5,7 @@ Gem Ores are a more advanced type of ore.  A Gem Ore doesn't drop itself on mini
 In addition to the values that can be defined for metal ores, gem ores can also define:
 * Drops - What the ore drops when mined.
   * Drops can either be a string such as "minecraft:diamond" or
-  * A JSON Object defining a custom item that the ore will drop
+  * A JSON Object defining a custom item that the ore will drop.  See [here](https://github.com/RoMiMoCo/Ores/wiki/Custom-Drops)
 
 
 Variant gem ores are affected by fortune differently.
