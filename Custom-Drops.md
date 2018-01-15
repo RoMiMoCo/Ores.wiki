@@ -8,4 +8,4 @@ The definition for the custom drop is a JSON object in which the following value
 * BurnTime - How long the item will burn in a furnace (vanilla coal burns for 800)
 
 Armor and tools will only be created if the items type is "gem"
-The custom drop will be ore-dicted as "type""name", so a drop of type fuel name epicAwesomeCoal will be oredicted as fuelepicAwesomeCoal
+The custom drop will be ore-dicted as "type""Name", so a drop of type fuel name epicAwesomeCoal will be ore-dicted as fuelEpicAwesomeCoal
