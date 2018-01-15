@@ -18,4 +18,8 @@ The following values can be defined for metal ores:
   * MaxY - the maximum Y level for the ore.
   * SpawnChance - How many times per chunk the ore will be attempt to spawn.
   * VeinSize - How many blocks will be spawned in a single vein.
+  * Rarities - A JSON Object containing a key-value pair for one or all variants.
+    * Key: "Poor", "Low", "Moderate","High","Rich"
+    * Value: An integer value indicating what percentage of all ores of that type the current variant will be.
+  * Biomes - A JSON Array of biome names that the ore will spawn in.  This is the registry name of the biome without the prefix.
 
