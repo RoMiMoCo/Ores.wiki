@@ -15,4 +15,4 @@ Variant gem ores are affected by fortune differently.
 * high - affected by fortune, drops 0-3 (before fortune bonus)
 * rich - affected by fortune, drops 0-4 (before fortune bonus)
 
-If using a string to define a drop from vanilla or another mod, the syntax modid:item/meta can be used to specify what metadata the drop should have.  For example, Lapis would be "minecraft:dye/4"
+If using a string to define a drop from vanilla or another mod, the syntax "modid:item/meta" can be used to specify what metadata the drop should have.  For example, Lapis would be "minecraft:dye/4"
